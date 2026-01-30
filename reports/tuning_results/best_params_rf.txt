@@ -1,0 +1,8 @@
+Best CV Score (F1 Weighted): 0.9899762713558055
+Best Parameters:
+bootstrap: False
+criterion: gini
+max_depth: 30
+min_samples_leaf: 1
+min_samples_split: 9
+n_estimators: 224

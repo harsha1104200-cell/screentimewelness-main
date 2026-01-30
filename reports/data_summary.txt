@@ -1,0 +1,37 @@
+Data Summary Report
+===================
+
+Shape: (1000, 17)
+
+Missing Values:
+Age                          0
+Gender                       0
+Work_Screen_Time             0
+Social_Media_Hours           0
+Gaming_Hours                 0
+Total_Screen_Time            0
+Sleep_Hours                  0
+Physical_Activity_Hours      0
+Mental_Wellness_Score        0
+Risk_Category                0
+Weekend_Screen_Hours         0
+Blue_Light_Filter            0
+Eye_Strain_Rating            0
+Stress_Level                 0
+Primary_Device               0
+Productivity_Score           0
+Social_Interaction_Rating    0
+dtype: int64
+
+Description:
+              Age  Work_Screen_Time  Social_Media_Hours  ...  Stress_Level  Productivity_Score  Social_Interaction_Rating
+count  1000.00000       1000.000000         1000.000000  ...   1000.000000         1000.000000                1000.000000
+mean     40.41200          5.262400            2.233300  ...      3.160500            6.548100                   5.423300
+std      13.31411          1.925969            1.311221  ...      1.317735            1.792861                   2.078838
+min      18.00000          0.000000            0.000000  ...      1.000000            1.000000                   1.000000
+25%      28.00000          4.000000            1.275000  ...      2.100000            5.300000                   3.900000
+50%      40.00000          5.100000            2.200000  ...      3.200000            6.500000                   5.400000
+75%      53.00000          6.400000            3.300000  ...      4.000000            7.900000                   6.900000
+max      62.00000         11.000000            5.400000  ...      9.000000           10.000000                  10.000000
+
+[8 rows x 13 columns]

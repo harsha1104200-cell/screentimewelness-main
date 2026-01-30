@@ -1,0 +1,12 @@
+Statistical Validation Report
+=============================
+
+Hypothesis Test: Paired t-test
+Model A: Logistic Regression (Baseline)
+Model B: Random Forest (Advanced)
+
+Model A Mean Accuracy (10-fold CV): 0.8800
+Model B Mean Accuracy (10-fold CV): 0.9925
+
+p-value: 1.0197e-05
+Result: The improvement is statistically Significant at alpha=0.05.

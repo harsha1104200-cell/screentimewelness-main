@@ -1,0 +1,10 @@
+Final Model Selection Report
+============================
+
+Selected Model: XGBoost
+
+Accuracy: 1.0000
+F1_Score: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+ROC_AUC: 1.0000
