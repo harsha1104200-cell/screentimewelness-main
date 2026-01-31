@@ -55,6 +55,10 @@ Screentimewellness-main/
 
 Run the scripts in the following order to execute the full pipeline:
 
+## TO RUN THE MAIN FILE
+python main.py
+
+#To run seperately every file
 ### Phase 1: Data Preparation
 ```bash
 # 1. Augment raw data to ~1000 rows for robust training
